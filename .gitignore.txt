@@ -1,0 +1,8 @@
+target/
+tokens/
+client_secret*.json
+*.key
+*.log
+bin/
+*.class
+.env
